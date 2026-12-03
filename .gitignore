@@ -51,6 +51,14 @@ build_script.txt
 # Generated assets (default: forbidden)
 /imputegap/imputegap_assets/**
 
+# Python bytecode, packaging outputs and virtual environments
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+*.egg-info/
+.venv/
+
 # ============================================================
 # ALLOWED: Explicit exceptions to ignored patterns
 # ============================================================
