@@ -176,7 +176,7 @@ docker pull qnater/imputegap:1.1.21
 Run the Docker container:
 
 ```bash
-docker run -p 8888:8888 qnater/imputegap:1.1.21
+docker run -p 127.0.0.1:8888:8888 qnater/imputegap:1.1.21
 ``` 
 -->
 

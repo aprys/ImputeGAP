@@ -54,7 +54,7 @@ To install ImputeGAP, pre-configured with Jupyter Notebook, as a Docker containe
 
         .. code-block:: powershell
 
-            docker run -p 8888:8888 qnater/imputegap:1.1.21
+            docker run -p 127.0.0.1:8888:8888 qnater/imputegap:1.1.21
 
         Open the following link:
 
@@ -81,7 +81,7 @@ To install ImputeGAP, pre-configured with Jupyter Notebook, as a Docker containe
 
         .. code-block:: powershell
 
-            docker run -p 8888:8888 qnater/imputegap:1.1.21
+            docker run -p 127.0.0.1:8888:8888 qnater/imputegap:1.1.21
 
         Open the following link:
 
@@ -107,7 +107,7 @@ To install ImputeGAP, pre-configured with Jupyter Notebook, as a Docker containe
 
         .. code-block:: powershell
 
-            docker run -p 8888:8888 qnater/imputegap:1.1.21
+            docker run -p 127.0.0.1:8888:8888 qnater/imputegap:1.1.21
 
         Open the following link:
 

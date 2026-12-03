@@ -62,7 +62,7 @@ ImputeGAP is compatible with Python>=3.11 and Unix/WSL environment.
 
                 .. code-block:: powershell
 
-                    docker run -p 8888:8888 qnater/imputegap:1.1.3
+                    docker run -p 127.0.0.1:8888:8888 qnater/imputegap:1.1.3
 
                 Open the following link:
 
@@ -84,7 +84,7 @@ ImputeGAP is compatible with Python>=3.11 and Unix/WSL environment.
 
                 .. code-block:: powershell
 
-                    docker run -p 8888:8888 qnater/imputegap:1.1.3
+                    docker run -p 127.0.0.1:8888:8888 qnater/imputegap:1.1.3
 
                 Open the following link:
 
